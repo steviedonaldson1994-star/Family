@@ -1,0 +1,84 @@
+.banner {
+    text-align: center;
+    padding: 20px;
+    background: url(https://t4.ftcdn.net/jpg/03/10/76/23/360_F_310762395_jZC0z3HGxwiM7kYo6K0ZG2dsECFtEhGn.jpg);
+    margin: 0 auto 60px auto;
+}
+
+.banner img {
+    width: auto;
+    height: 300px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.banner h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    font-family: 'Arial', sans-serif;
+}
+
+.banner aside {
+    font-size: 20px;
+    font-family: 'Arial', sans-serif;
+    margin-top: 10px;
+}
+
+body {
+    margin: 0;
+    background-color: rgb(205, 148, 179);
+}
+
+.family-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    gap: 24px;
+}
+
+.family-container p {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.family-members {
+    text-align: center;
+    flex: 0 0 150px;
+}
+
+.family-members img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 20%;
+}
+
+.family-members h3 {
+    margin-top: 10px;
+    font-style: italic;
+    font-weight: 500;
+    font-family: 'Arial', sans-serif;
+}
+
+.Ayden {
+    object-position: center top !important;
+}
+
+.Contact-Form {
+    margin: 40px auto;
+    max-width: 400px;
+    padding: 20px;
+    text-align: center;
+    border: 3px solid #333;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+.Contact {
+    font-family: 'Times New Roman', serif !important;
+}
